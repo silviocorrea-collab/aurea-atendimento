@@ -1,0 +1,65 @@
+{
+  "exportedAt": "2026-11-28",
+  "note": "Estado registrado antes de qualquer limpeza. Nenhuma execução foi cancelada.",
+  "executions": [
+    {
+      "workflowId": "P38xKy61FxiUD117",
+      "executionId": "3",
+      "mode": "trigger (origem: n8n Assistant / instance_ai)",
+      "status": "waiting",
+      "startedAt": "2026-11-10T23:38:14.895Z",
+      "waitTill": "3000-01-01T00:00:00.000Z",
+      "lastNodeExecuted": "Revisão e Aprovação (nó de uma versão ANTERIOR da Fábrica, que não existe mais no workflow atual)",
+      "nodesExecuted": [
+        "Cadastro do Imóvel",
+        "Organizar Dados",
+        "Gerar Conteúdos",
+        "Montar Pacote de Revisão"
+      ],
+      "aiTokenUsage": {
+        "inputTokens": 925,
+        "outputTokens": 1167
+      },
+      "model": "gpt-5.4-mini",
+      "formInput": {
+        "codigo_imovel": "TESTE-001",
+        "tipo_imovel": "Casa em condomínio",
+        "finalidade": "Venda",
+        "bairro": "Condomínio Shambala III",
+        "cidade": "Atibaia - SP",
+        "preco": "R$ 1.480.000",
+        "area_util": "240",
+        "area_terreno": "600",
+        "quartos": 3,
+        "suites": 3,
+        "vagas": 4,
+        "caracteristicas": "Sala ampla com pé-direito duplo, lareira, cozinha integrada planejada, área gourmet com churrasqueira, piscina aquecida, jardim, escritório, energia solar",
+        "diferenciais": "Vista para a Pedra Grande, condomínio com portaria 24h, trilhas e muito verde, 5 minutos do centro",
+        "publico_alvo": "Famílias que buscam qualidade de vida perto de São Paulo",
+        "observacoes": "Imóvel de teste - não publicar"
+      },
+      "dataPreservation": "Saída da IA idêntica ao registro id=1 (TESTE-001) da Data Table, que já foi importado. Nenhum dado exclusivo nesta execução além do que está neste arquivo."
+    },
+    {
+      "workflowId": "soOcWC2OnTDiPHM5",
+      "executionId": "9",
+      "mode": "manual",
+      "status": "waiting",
+      "startedAt": "2026-11-11T08:49:25.840Z",
+      "stoppedAt": "2026-11-11T08:49:25.941Z",
+      "waitTill": "3000-01-01T00:00:00.000Z",
+      "dataPreservation": "Execução de teste manual que nunca registrou decisão (TESTE-001 continua 'Pendente de revisão'). Sem dados a preservar."
+    }
+  ],
+  "emptyHttpNode": {
+    "workflowId": "P38xKy61FxiUD117",
+    "name": "HTTP Request",
+    "id": "582d2444-9785-43e6-ac0b-715efdd48fb9",
+    "parameters": {
+      "options": {}
+    },
+    "connected": false,
+    "credentials": null,
+    "dataPreservation": "Sem URL, sem credencial, sem conexão e sem execução. Nenhum dado a preservar."
+  }
+}

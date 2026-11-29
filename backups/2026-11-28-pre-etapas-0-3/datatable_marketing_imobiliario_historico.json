@@ -1,0 +1,48 @@
+{
+  "dataTableId": "EXYmDd208mhMOHX1",
+  "name": "marketing_imobiliario_historico",
+  "projectId": "7XdjSCHXCiFMPoMv",
+  "exportedAt": "2026-11-28",
+  "rowCount": 1,
+  "columns": [
+    "codigo_imovel",
+    "tipo_imovel",
+    "localizacao",
+    "preco",
+    "metragem",
+    "analise_imovel",
+    "legenda_instagram",
+    "roteiro_reels",
+    "anuncio_meta_ads",
+    "post_google_business",
+    "titulos_chamadas",
+    "status_aprovacao",
+    "comentarios_revisor",
+    "gerado_em(date)",
+    "decidido_em(date)",
+    "historico_decisoes"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "codigo_imovel": "TESTE-001",
+      "tipo_imovel": "Casa em condomínio",
+      "localizacao": "Condomínio Shambala III, Atibaia - SP",
+      "preco": "R$ 1.480.000",
+      "metragem": "Construída/útil: 240 m² | Terreno: 600 m²",
+      "analise_imovel": "Tipo: Casa em condomínio\nLocalização: Condomínio Shambala III, Atibaia - SP\nPreço: R$ 1.480.000\nMetragem: 240 m² de área construída/útil | 600 m² de terreno\nCaracterísticas:\n- 3 dormitórios\n- 3 suítes\n- 4 vagas\n- Sala ampla com pé-direito duplo\n- Lareira\n- Cozinha integrada planejada\n- Área gourmet com churrasqueira\n- Piscina aquecida\n- Jardim\n- Escritório\n- Energia solar\nDiferenciais:\n- Vista para a Pedra Grande\n- Condomínio com portaria 24h\n- Trilhas e muito verde\n- 5 minutos do centro\nPúblico sugerido: Famílias que buscam qualidade de vida, conforto e segurança em Atibaia, com fácil acesso ao centro e contato com a natureza.",
+      "legenda_instagram": "Casa em condomínio com conforto, segurança e vista privilegiada em Atibaia.\n\nDestaques do imóvel:\n• 3 suítes\n• Sala ampla com pé-direito duplo e lareira\n• Cozinha integrada planejada\n• Área gourmet com churrasqueira\n• Piscina aquecida e jardim\n• Escritório e energia solar\n• Vista para a Pedra Grande\n• Condomínio com portaria 24h, trilhas e muito verde\n\nUma excelente opção para quem busca qualidade de vida perto de São Paulo.\n\nSilvio Corrêa | CRECI 321103-F | RE/MAX Infinity\n\nEntre em contato via direct ou WhatsApp para mais informações.",
+      "roteiro_reels": "Duração total: 45s\n\n[0-3s] Cena: Imagem externa da casa com abertura impactante para a vista e a fachada.\nNarração: Olha essa casa em condomínio em Atibaia com vista privilegiada.\nTexto na tela: Casa em condomínio em Atibaia\n\n[3-8s] Cena: Entrada da casa e destaque para a sala ampla com pé-direito duplo.\nNarração: São 240 metros de área construída, com sala ampla e pé-direito duplo.\nTexto na tela: 240 m² de área construída\n\n[8-13s] Cena: Sala com lareira e integração dos ambientes.\nNarração: O ambiente é acolhedor, com lareira e integração dos espaços.\nTexto na tela: Sala ampla + lareira\n\n[13-19s] Cena: Cozinha integrada planejada e transição para a área gourmet.\nNarração: A cozinha integrada planejada conecta conforto e praticidade no dia a dia.\nTexto na tela: Cozinha integrada planejada\n\n[19-26s] Cena: Área gourmet com churrasqueira e piscina aquecida.\nNarração: Na área externa, churrasqueira, piscina aquecida e muito espaço para aproveitar.\nTexto na tela: Área gourmet + piscina aquecida\n\n[26-33s] Cena: Jardim, escritório e detalhes da casa.\nNarração: A casa ainda conta com jardim, escritório e energia solar.\nTexto na tela: Jardim | Escritório | Energia solar\n\n[33-40s] Cena: Planos da vista para a Pedra Grande e áreas verdes do condomínio.\nNarração: Tudo isso em um condomínio com portaria 24 horas, trilhas, muito verde e vista para a Pedra Grande.\nTexto na tela: Vista para a Pedra Grande\n\n[40-45s] Cena: Fechamento com fachada e chamada para contato.\nNarração: Silvio Corrêa | CRECI 321103-F | RE/MAX Infinity. Fale comigo e saiba mais.\nTexto na tela: Entre em contato",
+      "anuncio_meta_ads": "Texto principal: Casa em condomínio em Atibaia com 3 suítes, piscina aquecida e vista para a Pedra Grande. Silvio Corrêa | CRECI 321103-F | RE/MAX Infinity.\nTítulo: Casa em condomínio em Atibaia\nDescrição: 3 suítes e piscina aquecida\nCTA: Saiba mais",
+      "post_google_business": "Casa em condomínio à venda no Condomínio Shambala III, em Atibaia - SP, com 3 suítes, sala ampla com pé-direito duplo, lareira, cozinha integrada planejada, área gourmet com churrasqueira, piscina aquecida, jardim, escritório e energia solar. O imóvel oferece vista para a Pedra Grande e está localizado em condomínio com portaria 24h, trilhas e muito verde, a 5 minutos do centro. Silvio Corrêa | CRECI 321103-F | RE/MAX Infinity.\n\nBotão sugerido: Saiba mais",
+      "titulos_chamadas": "Títulos:\n- Casa em condomínio à venda em Atibaia\n- 3 suítes, piscina aquecida e vista para a Pedra Grande\n- Conforto e segurança no Shambala III\n- Casa com energia solar e área gourmet em Atibaia\n- Excelente casa em condomínio perto do centro\n\nChamadas comerciais:\n- Agende sua visita\n- Saiba mais sobre este imóvel\n- Conforto e segurança em Atibaia\n- Fale com Silvio Corrêa\n- Encante-se com essa oportunidade",
+      "status_aprovacao": "Pendente de revisão",
+      "comentarios_revisor": "",
+      "gerado_em": "2026-11-10T23:45:00.000Z",
+      "decidido_em": null,
+      "historico_decisoes": "10/11/2026 20:45 - Pendente de revisão - conteúdos importados da execução 3, sem nova chamada à IA",
+      "createdAt": "2026-11-10T23:46:49.611Z",
+      "updatedAt": "2026-11-10T23:46:49.611Z"
+    }
+  ]
+}
